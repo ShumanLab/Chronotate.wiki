@@ -14,7 +14,7 @@ a.	By default this should create a python 3 environment with python 3, tkinter (
 a.	`conda install pandas`  
 b.	`conda install pillow`  
 c.	`pip install av==11`  
-i.	if pip was not installed by default in step 4, install with: `conda install pip`  
+d.	if pip was not installed by default in step 4, install with: `conda install pip`  
 9.	use cd command to change directory to the unzipped folder from step 3:
 a.	ex: `cd /Users/Username/Desktop/Chronotate-main`  
 10.	run chronotate with: `python Chronotate.py`  
